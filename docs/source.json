@@ -3,7 +3,7 @@
   "identifier": "com.xigua.esign.source",
   "subtitle": "自动跟踪 GitHub 发布的个人 iOS 软件源",
   "description": "由 GitHub Actions 每 3 小时自动同步最新 Release 并解析 IPA 真实元数据，兼容轻松签（ESign）与 AltStore。",
-  "iconURL": "icons/source-icon.png",
+  "iconURL": "https://z4jst.github.io/xigua-ipa-source/icons/source-icon.png",
   "tintColor": "#2ECC71",
   "apps": [
     {
@@ -12,7 +12,7 @@
       "developerName": "OpenMinis",
       "subtitle": "跨平台开源 AI Agent 应用（全能力 full-jit 版）",
       "localizedDescription": "OpenMinis — The AI Agent app across platforms. Fully free and open source.",
-      "iconURL": "icons/com.openminis.app.png",
+      "iconURL": "https://z4jst.github.io/xigua-ipa-source/icons/com.openminis.app.png",
       "tintColor": "#007AFF",
       "version": "1.17.30",
       "versionDate": "2026-12-24T16:53:41Z",
@@ -41,5 +41,7 @@
       ]
     }
   ],
-  "news": []
+  "news": [],
+  "website": "https://github.com/z4jst/xigua-ipa-source",
+  "sourceURL": "https://z4jst.github.io/xigua-ipa-source/source.json"
 }
