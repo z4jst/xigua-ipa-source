@@ -1,0 +1,24 @@
+{
+  "935655961": {
+    "repo": "OpenMinis/OpenMinis",
+    "asset_name": "Minis-1.17-30-full-jit.ipa",
+    "updated_at": "2026-12-24T16:53:30Z",
+    "bundle_id": "com.openminis.app",
+    "app_name": "Minis",
+    "short_version": "1.17",
+    "build_version": "30",
+    "min_os_version": "16.0",
+    "icon_file": "icons/com.openminis.app.png"
+  },
+  "875178974": {
+    "repo": "OpenMinis/OpenMinis",
+    "asset_name": "Minis-1.17-16-full-jit.ipa",
+    "updated_at": "2026-12-13T15:38:14Z",
+    "bundle_id": "com.openminis.app",
+    "app_name": "Minis",
+    "short_version": "1.17",
+    "build_version": "16",
+    "min_os_version": "16.0",
+    "icon_file": "icons/com.openminis.app.png"
+  }
+}

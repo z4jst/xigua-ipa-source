@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>西瓜软件源</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f6f4;
+      --card: #ffffff;
+      --text: #14201a;
+      --muted: #5a6c63;
+      --border: rgba(20, 32, 26, 0.10);
+      --accent: #2ecc71;
+      --accent-dark: #1d9a54;
+      --accent-soft: rgba(46, 204, 113, 0.12);
+      --code-bg: #eef2ef;
+      --shadow: 0 8px 28px rgba(15, 38, 26, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1613;
+        --card: #18231e;
+        --text: #eef5f1;
+        --muted: #98aba2;
+        --border: rgba(255, 255, 255, 0.10);
+        --accent: #38d97c;
+        --accent-dark: #25b864;
+        --accent-soft: rgba(56, 217, 124, 0.16);
+        --code-bg: #101915;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.32);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 20px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .source-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--code-bg);
+    }
+
+    h1 {
+      margin: 0 0 4px;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .desc {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .url-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+
+    .url-text {
+      flex: 1;
+      min-width: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      color: var(--text);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.12s ease, background 0.12s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+
+    .btn-primary {
+      background: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      border-color: rgba(46, 204, 113, 0.25);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--muted);
+      margin: 22px 4px 10px;
+    }
+
+    .app-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    .app-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .app-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--code-bg);
+    }
+
+    .app-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .app-name {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .app-sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 14px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      background: var(--code-bg);
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .pill-version {
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-weight: 600;
+    }
+
+    details {
+      margin-top: 12px;
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      user-select: none;
+    }
+
+    pre.changelog {
+      margin: 10px 0 0;
+      padding: 12px;
+      border-radius: 12px;
+      background: var(--code-bg);
+      font-family: inherit;
+      font-size: 12.5px;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 280px;
+      overflow: auto;
+      color: var(--text);
+    }
+
+    .empty, .error {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <img id="source-icon" class="source-icon" src="./icons/source-icon.png" alt="源图标">
+        <div>
+          <h1 id="source-name">西瓜软件源</h1>
+          <p id="source-subtitle" class="subtitle">正在加载软件源信息…</p>
+        </div>
+      </div>
+      <p id="source-desc" class="desc"></p>
+      <div class="url-box">
+        <span id="source-url-text" class="url-text"></span>
+      </div>
+      <div class="actions">
+        <button id="copy-btn" class="btn btn-primary" type="button">复制源地址（轻松签）</button>
+        <a id="altstore-btn" class="btn btn-secondary" href="#">导入 AltStore</a>
+        <a id="json-link" class="btn btn-ghost" href="./source.json" target="_blank" rel="noopener">查看 source.json</a>
+      </div>
+    </section>
+
+    <div id="apps-heading" class="section-title">应用列表</div>
+    <section id="apps-list">
+      <div class="empty">加载中…</div>
+    </section>
+
+    <footer>
+      复制上方地址，在轻松签「软件源 → 添加」中粘贴即可订阅。
+    </footer>
+  </main>
+
+  <script>
+    function formatBytes(bytes) {
+      if (!bytes || bytes <= 0) return '未知大小';
+      const units = ['B', 'KB', 'MB', 'GB'];
+      let value = bytes;
+      let idx = 0;
+      while (value >= 1024 && idx < units.length - 1) {
+        value /= 1024;
+        idx += 1;
+      }
+      return value.toFixed(idx === 0 ? 0 : 1) + ' ' + units[idx];
+    }
+
+    function formatDate(iso) {
+      if (!iso) return '未知日期';
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return iso.slice(0, 10);
+      return d.toISOString().slice(0, 10);
+    }
+
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined && text !== null) node.textContent = String(text);
+      return node;
+    }
+
+    function computeSourceUrl(data) {
+      if (data && data.sourceURL && /^https?:\/\//i.test(data.sourceURL)) {
+        return data.sourceURL;
+      }
+      return new URL('./source.json', window.location.href).href;
+    }
+
+    async function copyText(text, btn) {
+      const original = btn.textContent;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        btn.textContent = '已复制 ✓';
+      } catch {
+        btn.textContent = '请手动复制上方链接';
+      }
+      setTimeout(() => { btn.textContent = original; }, 2200);
+    }
+
+    function renderApp(app) {
+      const card = el('article', 'app-card');
+
+      const header = el('div', 'app-header');
+      const icon = document.createElement('img');
+      icon.className = 'app-icon';
+      icon.alt = app.name || 'App';
+      icon.src = app.iconURL || './icons/source-icon.png';
+      header.appendChild(icon);
+
+      const main = el('div', 'app-main');
+      main.appendChild(el('h2', 'app-name', app.name || app.bundleIdentifier || '未命名应用'));
+      if (app.subtitle || app.developerName) {
+        main.appendChild(el('p', 'app-sub', app.subtitle || app.developerName));
+      }
+      header.appendChild(main);
+      card.appendChild(header);
+
+      const meta = el('div', 'meta-row');
+      meta.appendChild(el('span', 'pill pill-version', 'v' + (app.version || '?')));
+      if (app.bundleIdentifier) meta.appendChild(el('span', 'pill', app.bundleIdentifier));
+      meta.appendChild(el('span', 'pill', formatBytes(app.size)));
+      meta.appendChild(el('span', 'pill', formatDate(app.versionDate)));
+      card.appendChild(meta);
+
+      const actions = el('div', 'actions');
+      if (app.downloadURL) {
+        const dl = el('a', 'btn btn-primary', '下载最新 IPA');
+        dl.href = app.downloadURL;
+        dl.target = '_blank';
+        dl.rel = 'noopener';
+        actions.appendChild(dl);
+      }
+      card.appendChild(actions);
+
+      if (app.versionDescription) {
+        const details = document.createElement('details');
+        details.appendChild(el('summary', '', '查看更新日志'));
+        details.appendChild(el('pre', 'changelog', app.versionDescription));
+        card.appendChild(details);
+      }
+
+      return card;
+    }
+
+    async function init() {
+      const fallbackUrl = computeSourceUrl(null);
+      const urlTextEl = document.getElementById('source-url-text');
+      const copyBtn = document.getElementById('copy-btn');
+      const altBtn = document.getElementById('altstore-btn');
+      const listEl = document.getElementById('apps-list');
+
+      urlTextEl.textContent = fallbackUrl;
+      altBtn.href = 'altstore://source?url=' + encodeURIComponent(fallbackUrl);
+
+      let currentSourceUrl = fallbackUrl;
+      copyBtn.addEventListener('click', () => copyText(currentSourceUrl, copyBtn));
+
+      try {
+        const res = await fetch('./source.json', { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+
+        document.title = data.name || '西瓜软件源';
+        document.getElementById('source-name').textContent = data.name || '西瓜软件源';
+        document.getElementById('source-subtitle').textContent = data.subtitle || '';
+        document.getElementById('source-desc').textContent = data.description || '';
+        if (data.iconURL) document.getElementById('source-icon').src = data.iconURL;
+
+        currentSourceUrl = computeSourceUrl(data);
+        urlTextEl.textContent = currentSourceUrl;
+        altBtn.href = 'altstore://source?url=' + encodeURIComponent(currentSourceUrl);
+
+        const apps = Array.isArray(data.apps) ? data.apps : [];
+        document.getElementById('apps-heading').textContent = `应用列表（${apps.length}）`;
+        listEl.innerHTML = '';
+        if (apps.length === 0) {
+          listEl.appendChild(el('div', 'empty', '暂无已同步应用，请检查 config/apps.json 并运行工作流。'));
+        } else {
+          for (const app of apps) listEl.appendChild(renderApp(app));
+        }
+      } catch (err) {
+        listEl.innerHTML = '';
+        listEl.appendChild(
+          el('div', 'error', '无法读取 source.json：' + err.message + '（如通过本地 file:// 打开，请改用 HTTP 服务预览）')
+        );
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

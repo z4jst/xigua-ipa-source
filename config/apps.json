@@ -1,0 +1,28 @@
+{
+  "source": {
+    "name": "西瓜软件源",
+    "identifier": "com.xigua.esign.source",
+    "subtitle": "自动跟踪 GitHub 发布的个人 iOS 软件源",
+    "description": "由 GitHub Actions 每 3 小时自动同步最新 Release 并解析 IPA 真实元数据，兼容轻松签（ESign）与 AltStore。",
+    "tint_color": "#2ECC71",
+    "base_url": "",
+    "download_mirror": "",
+    "max_versions_per_app": 5,
+    "max_changelog_chars": 1500
+  },
+  "apps": [
+    {
+      "repo": "OpenMinis/OpenMinis",
+      "enabled": true,
+      "include_prerelease": true,
+      "tag_regex": "^ios-",
+      "asset_regex": "(?i)-full(-jit)?\\.ipa$",
+      "version_strategy": "auto",
+      "name": "",
+      "developer_name": "OpenMinis",
+      "subtitle": "跨平台开源 AI Agent 应用（全能力 full-jit 版）",
+      "tint_color": "#007AFF",
+      "icon_url": ""
+    }
+  ]
+}

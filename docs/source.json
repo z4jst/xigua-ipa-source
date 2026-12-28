@@ -1,0 +1,45 @@
+{
+  "name": "西瓜软件源",
+  "identifier": "com.xigua.esign.source",
+  "subtitle": "自动跟踪 GitHub 发布的个人 iOS 软件源",
+  "description": "由 GitHub Actions 每 3 小时自动同步最新 Release 并解析 IPA 真实元数据，兼容轻松签（ESign）与 AltStore。",
+  "iconURL": "icons/source-icon.png",
+  "tintColor": "#2ECC71",
+  "apps": [
+    {
+      "name": "Minis",
+      "bundleIdentifier": "com.openminis.app",
+      "developerName": "OpenMinis",
+      "subtitle": "跨平台开源 AI Agent 应用（全能力 full-jit 版）",
+      "localizedDescription": "OpenMinis — The AI Agent app across platforms. Fully free and open source.",
+      "iconURL": "icons/com.openminis.app.png",
+      "tintColor": "#007AFF",
+      "version": "1.17.30",
+      "versionDate": "2026-12-24T16:53:41Z",
+      "versionDescription": "**[English](#user-content-english) · [中文](#user-content-chinese)** — 中文说明在英文之后\n\n<a id=\"english\"></a>\n\n## English\n\nThis is a beta build for people who sign Minis themselves. App Store and TestFlight users do not need it.\n\n**Export a backup in your current Minis before you install.** A different bundle ID or a different way of signing makes a separate app, and the two do not share data.\n\n### New features (since build 16)\n- **Added Computers** (Settings › Computers): add your own Mac or Linux computer over SSH, with a password or a private key. Commands and file operations of a chat can run in the Minis Linux environment on that computer, which is separate from the computer's own system and files.\n  - Added a place to run for each chat: This iPhone or one of your computers. You can also set the default computer for new chats.\n  - Added computer groups: move to the next computer when one cannot be reached (This iPhone can be the last one), share the load between several, or choose by network.\n  - Added `minis-ssh-use`: with your permission, the assistant can run commands in the computer's own system. Set each computer to Don't Use, Ask First or Always Allow.\n- **Added model provider definition files**: add or adapt an AI provider with a JavaScript file. Import one in Settings › Manage Providers › Model Provider Definitions, or share the file to Minis.\n  - A provider created from a file has to stay linked to it. Enter your key, then tap Refresh to get its models.\n\n…（完整更新日志请前往 GitHub Release 查看）",
+      "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build30/Minis-1.17-30-full-jit.ipa",
+      "size": 174893005,
+      "versions": [
+        {
+          "version": "1.17.30",
+          "date": "2026-12-24T16:53:41Z",
+          "localizedDescription": "**[English](#user-content-english) · [中文](#user-content-chinese)** — 中文说明在英文之后\n\n<a id=\"english\"></a>\n\n## English\n\nThis is a beta build for people who sign Minis themselves. App Store and TestFlight users do not need it.\n\n**Export a backup in your current Minis before you install.** A different bundle ID or a different way of signing makes a separate app, and the two do not share data.\n\n### New features (since build 16)\n- **Added Computers** (Settings › Computers): add your own Mac or Linux computer over SSH, with a password or a private key. Commands and file operations of a chat can run in the Minis Linux environment on that computer, which is separate from the computer's own system and files.\n  - Added a place to run for each chat: This iPhone or one of your computers. You can also set the default computer for new chats.\n  - Added computer groups: move to the next computer when one cannot be reached (This iPhone can be the last one), share the load between several, or choose by network.\n  - Added `minis-ssh-use`: with your permission, the assistant can run commands in the computer's own system. Set each computer to Don't Use, Ask First or Always Allow.\n- **Added model provider definition files**: add or adapt an AI provider with a JavaScript file. Import one in Settings › Manage Providers › Model Provider Definitions, or share the file to Minis.\n  - A provider created from a file has to stay linked to it. Enter your key, then tap Refresh to get its models.\n\n…（完整更新日志请前往 GitHub Release 查看）",
+          "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build30/Minis-1.17-30-full-jit.ipa",
+          "size": 174893005,
+          "buildVersion": "30",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.17.16",
+          "date": "2026-12-13T15:41:59Z",
+          "localizedDescription": "**[English](#user-content-english) · [中文](#user-content-chinese)** — 中文说明在英文之后\n\n<a id=\"english\"></a>\n\n## English\n\nThis is a beta build for people who sign Minis themselves. App Store and TestFlight users do not need it.\n\n> A newer build is available: [build 30](https://github.com/OpenMinis/OpenMinis/releases/tag/ios-v1.17-beta-build30). **TrollStore users on A12 and newer (iPhone XS / XR and later) need build 30**: this build's TrollStore package crashes at launch there (#687).\n\n**Export a backup in your current Minis before you install.** A different bundle ID or a different way of signing makes a separate app, and the two do not share data.\n\n### New features (since 1.16)\n\n**Chats**\n- Added Show Tool Details (Settings › Appearance › Tool Calls, off by default): while it is off, each tool run is one line with a live summary.\n- Added automatic folding of tool calls: a running turn keeps the latest three, and a finished turn folds up.\n- Added a sub agent pill at the top of the chat with the running sub agents and their time. Tap it to go to the card.\n- Added Move to… in the message box: text and attachments not sent yet can move to another chat, with 5 seconds to undo.\n- Added Add to Chat Input in file previews.\n- Added your picture and name (Settings › Soul › You), shown next to your messages. The assistant calls you by that name.\n- Added a Retry button when compacting a chat fails, and Skip on question cards.\n- Added Recent Used to the model picker.\n\n**Home and search**\n\n…（完整更新日志请前往 GitHub Release 查看）",
+          "downloadURL": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build16/Minis-1.17-16-full-jit.ipa",
+          "size": 135327023,
+          "buildVersion": "16",
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
