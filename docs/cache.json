@@ -20,5 +20,115 @@
     "build_version": "16",
     "min_os_version": "16.0",
     "icon_file": "icons/com.openminis.app.png"
+  },
+  "880495244": {
+    "repo": "Lingyan000/fluxdo",
+    "asset_name": "fluxdo-unsigned.ipa",
+    "updated_at": "2026-12-14T16:04:15Z",
+    "bundle_id": "com.github.lingyan000.fluxdo",
+    "app_name": "FluxDO",
+    "short_version": "0.2.33",
+    "build_version": "2026121422",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.github.lingyan000.fluxdo.png"
+  },
+  "821199271": {
+    "repo": "Lingyan000/fluxdo",
+    "asset_name": "fluxdo-unsigned.ipa",
+    "updated_at": "2026-12-02T07:50:23Z",
+    "bundle_id": "com.github.lingyan000.fluxdo",
+    "app_name": "FluxDO",
+    "short_version": "0.2.32",
+    "build_version": "2026120215",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.github.lingyan000.fluxdo.png"
+  },
+  "770553172": {
+    "repo": "Lingyan000/fluxdo",
+    "asset_name": "fluxdo-unsigned.ipa",
+    "updated_at": "2026-11-20T05:13:43Z",
+    "bundle_id": "com.github.lingyan000.fluxdo",
+    "app_name": "FluxDO",
+    "short_version": "0.2.31",
+    "build_version": "2026112011",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.github.lingyan000.fluxdo.png"
+  },
+  "742921190": {
+    "repo": "Lingyan000/fluxdo",
+    "asset_name": "fluxdo-unsigned.ipa",
+    "updated_at": "2026-11-13T08:38:04Z",
+    "bundle_id": "com.github.lingyan000.fluxdo",
+    "app_name": "FluxDO",
+    "short_version": "0.2.30",
+    "build_version": "2026111316",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.github.lingyan000.fluxdo.png"
+  },
+  "658776612": {
+    "repo": "Lingyan000/fluxdo",
+    "asset_name": "fluxdo-unsigned.ipa",
+    "updated_at": "2026-10-20T08:49:48Z",
+    "bundle_id": "com.github.lingyan000.fluxdo",
+    "app_name": "FluxDO",
+    "short_version": "0.2.29",
+    "build_version": "2026102016",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.github.lingyan000.fluxdo.png"
+  },
+  "952415664": {
+    "repo": "bggRGjQaUbCoE/PiliPlus",
+    "asset_name": "PiliPlus_ios_2.2.2+5726.ipa",
+    "updated_at": "2026-12-27T13:32:27Z",
+    "bundle_id": "com.example.piliplus",
+    "app_name": "PiliPlus",
+    "short_version": "2.2.2",
+    "build_version": "5726",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.example.piliplus.png"
+  },
+  "945903040": {
+    "repo": "bggRGjQaUbCoE/PiliPlus",
+    "asset_name": "PiliPlus_ios_2.2.2+5717.ipa",
+    "updated_at": "2026-12-26T10:47:21Z",
+    "bundle_id": "com.example.piliplus",
+    "app_name": "PiliPlus",
+    "short_version": "2.2.2",
+    "build_version": "5717",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.example.piliplus.png"
+  },
+  "746800298": {
+    "repo": "bggRGjQaUbCoE/PiliPlus",
+    "asset_name": "PiliPlus_ios_2.2.1+5655.ipa",
+    "updated_at": "2026-11-14T08:14:54Z",
+    "bundle_id": "com.example.piliplus",
+    "app_name": "PiliPlus",
+    "short_version": "2.2.1",
+    "build_version": "5655",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.example.piliplus.png"
+  },
+  "704768537": {
+    "repo": "bggRGjQaUbCoE/PiliPlus",
+    "asset_name": "PiliPlus_ios_2.2.0+5598.ipa",
+    "updated_at": "2026-11-03T07:45:54Z",
+    "bundle_id": "com.example.piliplus",
+    "app_name": "PiliPlus",
+    "short_version": "2.2.0",
+    "build_version": "5598",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.example.piliplus.png"
+  },
+  "701691722": {
+    "repo": "bggRGjQaUbCoE/PiliPlus",
+    "asset_name": "PiliPlus_ios_2.2.0+5590.ipa",
+    "updated_at": "2026-11-02T12:31:07Z",
+    "bundle_id": "com.example.piliplus",
+    "app_name": "PiliPlus",
+    "short_version": "2.2.0",
+    "build_version": "5590",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.example.piliplus.png"
   }
 }
