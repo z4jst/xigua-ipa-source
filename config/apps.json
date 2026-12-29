@@ -101,6 +101,71 @@
       "subtitle": "多区 App Store 管理器：切区、攒 IPA 库",
       "tint_color": "#007AFF",
       "icon_url": ""
+    },
+    {
+      "repo": "xinghelee/v2ex",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^V2EX-.*-unsigned\\.ipa$",
+      "version_strategy": "auto",
+      "name": "v2Explore",
+      "developer_name": "xinghelee",
+      "subtitle": "原生 V2EX 社区客户端",
+      "tint_color": "#333333",
+      "icon_url": ""
+    },
+    {
+      "repo": "huamurui/zhihu-minus-minus",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^zhihu-minus-minus-.*-unsigned\\.ipa$",
+      "version_strategy": "auto",
+      "name": "知乎--",
+      "developer_name": "huamurui",
+      "subtitle": "轻量简洁的第三方知乎客户端",
+      "tint_color": "#0066FF",
+      "icon_url": ""
+    },
+    {
+      "repo": "infinityf4p/TiebaPure-iOS",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^TiebaPure-.*-unsigned\\.ipa$",
+      "version_strategy": "auto",
+      "name": "TiebaPure",
+      "developer_name": "infinityf4p",
+      "subtitle": "SwiftUI 原生第三方百度贴吧客户端",
+      "tint_color": "#3385FF",
+      "icon_url": ""
+    },
+    {
+      "repo": "ResistanceTo/MiniWatts",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^MiniWatts-unsigned\\.ipa$",
+      "version_strategy": "auto",
+      "name": "MiniWatts",
+      "developer_name": "ResistanceTo",
+      "subtitle": "电池充电功率与温控实时监测",
+      "tint_color": "#FFCC00",
+      "icon_url": ""
+    },
+    {
+      "repo": "mengangs/ipadn",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^iPadn-.*-unsigned\\.ipa$",
+      "version_strategy": "auto",
+      "name": "iPadn",
+      "developer_name": "mengangs",
+      "subtitle": "App Store 历史版本下载与已购应用管理",
+      "tint_color": "#5AC8FA",
+      "icon_url": ""
     }
   ]
 }
