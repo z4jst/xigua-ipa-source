@@ -23,6 +23,32 @@
       "subtitle": "跨平台开源 AI Agent 应用（全能力 full-jit 版）",
       "tint_color": "#007AFF",
       "icon_url": ""
+    },
+    {
+      "repo": "Lingyan000/fluxdo",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^fluxdo-unsigned\\.ipa$",
+      "version_strategy": "auto",
+      "name": "FluxDO",
+      "developer_name": "Lingyan000",
+      "subtitle": "Linux.do 第三方客户端，内置 DoH 防 DNS 污染",
+      "tint_color": "#1F6FEB",
+      "icon_url": ""
+    },
+    {
+      "repo": "bggRGjQaUbCoE/PiliPlus",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^PiliPlus_ios_.*\\.ipa$",
+      "version_strategy": "auto",
+      "name": "PiliPlus",
+      "developer_name": "bggRGjQaUbCoE",
+      "subtitle": "Bilibili 第三方客户端：SponsorBlock、多账号、无痕",
+      "tint_color": "#FB7299",
+      "icon_url": ""
     }
   ]
 }
