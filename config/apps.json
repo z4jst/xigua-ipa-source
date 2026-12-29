@@ -88,6 +88,19 @@
       "subtitle": "用自己的 Apple ID 下载 App Store IPA（含旧版本）",
       "tint_color": "#34C759",
       "icon_url": ""
+    },
+    {
+      "repo": "Lakr233/Asspp",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^Asspp\\.ipa$",
+      "version_strategy": "auto",
+      "name": "Asspp",
+      "developer_name": "Lakr233",
+      "subtitle": "多区 App Store 管理器：切区、攒 IPA 库",
+      "tint_color": "#007AFF",
+      "icon_url": ""
     }
   ]
 }
