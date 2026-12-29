@@ -161,6 +161,189 @@
           "minOSVersion": "15.0"
         }
       ]
+    },
+    {
+      "name": "Camlo",
+      "bundleIdentifier": "com.kianuni.Camlo",
+      "developerName": "Kianuni",
+      "subtitle": "开幕：滑动解锁变身、裸眼 3D 与动态锁屏壁纸",
+      "localizedDescription": "Camlo · 开幕 — Bring your iPhone Lock Screen to life: 1-tap slide-to-unlock morphs, 3D depth & motion wallpapers, no PC/jailbreak (iOS / iPhone Duo 26–27)｜让锁屏活起来：免电脑一键直写上滑变身、裸眼 3D 与动态锁屏",
+      "iconURL": "https://z4jst.github.io/xigua-ipa-source/icons/com.kianuni.Camlo.png",
+      "tintColor": "#FF9500",
+      "version": "1.3.5",
+      "versionDate": "2026-12-12T13:40:42Z",
+      "versionDescription": "## Camlo v1.3.5 (Build 28)\n\n### 修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n- **重构为同包 `Light / Dark` 原生状态树** *(特别感谢 [@skyblue-girl](https://github.com/skyblue-girl) 在 [#10](https://github.com/Kianuni/Camlo/issues/10) 提供的真机对照排查与补丁参考)*：针对 `PosterBoard / CollectionsPoster` 在真机锁屏上不按描述符 `dark` 字段切换独立 `7401` 副包的机制，现将标准动画通道（`LayeredAnimation`）下的日间与夜间图层树合并编译进同一套 `7400` `.ca` 包内，由 `<Stage> Light` / `<Stage> Dark` 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 `CAEmitterLayer` 的粒子 `birthRate` 归零以降低锁屏待机功耗。\n- **明确 3D 陀螺仪（`ParameterizedCA`）与昼夜自动切换的通道边界**：因 `ParameterizedCA` 底层由 `<wallpaperPropertyGroups>`（`v_sleep` / `v_lock` / `v_home`）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 `7401` / `wallpaper_dark.ca` 副包，避免壁纸包体积无谓翻倍。\n- **修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray**：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 `120Hz` 实时预览舞台（同包 `Light / Dark` 状态平滑过渡不重载）与 `X-Ray` 透视面板的状态识别。\n\n---\n\n### Fix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)\n\n…（完整更新日志请前往 GitHub Release 查看）",
+      "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+      "size": 9566762,
+      "versions": [
+        {
+          "version": "1.3.5",
+          "date": "2026-12-12T13:40:42Z",
+          "localizedDescription": "## Camlo v1.3.5 (Build 28)\n\n### 修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n- **重构为同包 `Light / Dark` 原生状态树** *(特别感谢 [@skyblue-girl](https://github.com/skyblue-girl) 在 [#10](https://github.com/Kianuni/Camlo/issues/10) 提供的真机对照排查与补丁参考)*：针对 `PosterBoard / CollectionsPoster` 在真机锁屏上不按描述符 `dark` 字段切换独立 `7401` 副包的机制，现将标准动画通道（`LayeredAnimation`）下的日间与夜间图层树合并编译进同一套 `7400` `.ca` 包内，由 `<Stage> Light` / `<Stage> Dark` 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 `CAEmitterLayer` 的粒子 `birthRate` 归零以降低锁屏待机功耗。\n- **明确 3D 陀螺仪（`ParameterizedCA`）与昼夜自动切换的通道边界**：因 `ParameterizedCA` 底层由 `<wallpaperPropertyGroups>`（`v_sleep` / `v_lock` / `v_home`）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 `7401` / `wallpaper_dark.ca` 副包，避免壁纸包体积无谓翻倍。\n- **修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray**：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 `120Hz` 实时预览舞台（同包 `Light / Dark` 状态平滑过渡不重载）与 `X-Ray` 透视面板的状态识别。\n\n---\n\n### Fix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)\n\n…（完整更新日志请前往 GitHub Release 查看）",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+          "size": 9566762,
+          "buildVersion": "28",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.3.4",
+          "date": "2026-11-20T07:44:48Z",
+          "localizedDescription": "## Camlo v1.3.4 (Build 27)\n\n### 彻底修复 iOS 真机锁屏景深破框不触发 (#7, #3)\n- **定位并满足 `WallpaperKit` 原生景深白名单校验**：通过逆向 iOS `WallpaperKit.framework` (`supportsDepthEffect`)，确认系统会在切换真机锁屏前强制检查路径中是否包含 `Clownfish` 标记（`ParameterizedCA` 检查 `wallpaper.ca` 所在 `.wallpaper` 路径；`LayeredAnimation` 检查 `floatingAnimationFileNameKey` 指向的 `Floating.ca` 路径）；若不满足，系统即记录 `Depth not supported, collapsing floating view into foreground view` 并将前景层降级压到系统时间之后（导致在 Camlo App 内能遮挡 `09:41`，回到系统真机锁屏却总是时间压人物）。\n- **双引擎与历史壁纸自动原地自愈**：现已全面升级 3D `ParameterizedCA`（`7920.Camlo_Clownfish_3D-...wallpaper`）与滑动变身/实况 `LayeredAnimation`（`7400.Clownfish_WWDC_2022-...wallpaper` / `7400.WWDC_2022_Clownfish_Floating-...ca`）；**已保存在金库或外部导入的旧版 `.tendies` 壁纸**在升级至 `v1.3.4` 后会自动原地自愈迁移，无需重新创作。\n\n### 重塑 3D 陀螺仪 (`ParameterizedCA`) 立体视差与消重影 (#3)\n- **消除主体背后「双重轮廓重影」**：将背景 (`BG`) 与前景抠图 (`FG`) 的静止超采样倍率对齐为严格 `1:1`（`1.065x`），彻底解决旧版 `1.104x` 与 `1.052x` 尺寸不一致导致静止或晃动时人物头部、剑柄外侧露出一圈较大残影的问题。\n- **自动背景遮挡补全 (Occlusion Inpainting)**：在编译 3D 陀螺仪壁纸及金库自愈旧包时，自动对被前景抠图遮住的背景区域执行多尺度金字塔与水平扫线上下文补全，晃动手机错位时背后露出自然衔接的天空/云海/背景纹理，不再出现克隆人影。\n- **增加 `sublayerTransform` 3D 透视与立体倾斜**：收窄合理平移幅度并加入 `transform.rotation.x` / `transform.rotation.y` 空间倾角变换，还原接近原生的立体视差体验。\n- **云端全部 76 套官方 `.tendies` 同步升级**：涵盖「次元 3D」「海岸海报 3D」「iPhone Duo」「馆藏名画」共 76 套官方云端包已全部重新编译并通过 `CAPackage` 与 SHA-256 校验。\n\n---\n\n### Fix On-Device Lock Screen Clock-Depth (#7, #3)\n\n…（完整更新日志请前往 GitHub Release 查看）",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
+          "size": 9563095,
+          "buildVersion": "27",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.3.3",
+          "date": "2026-11-19T00:45:24Z",
+          "localizedDescription": "## Camlo v1.3.3 (Build 26)\n\n### 修复 SideStore / AltStore 个人免费 Apple ID 安装失败 (#6)\n- **修复 `appIdName` 非法字符报错**：感谢 `@linszx` 的精准定位！此前主 `Info.plist` 顶层 `CFBundleDisplayName` 设为 `\"开幕 Camlo\"`，导致 SideStore / AltStore（底层 `SideSign` / `AltSign`）在向苹果开发者接口 `addAppId` 注册 App ID 时因包含中文及空格而触发 `An invalid value '开幕 Camlo' was provided for the parameter 'appIdName'` 安装失败。\n- **纯 ASCII 顶层名称 + 原生 `InfoPlist.strings` 本地化**：现已将主 `Info.plist` 顶层 `CFBundleDisplayName` 与 `apps.json` `name` 统一改为纯 ASCII 的 `\"Camlo\"`，同时启用 `LSHasLocalizedDisplayName` 并通过 `InfoPlist.xcstrings` 生成 `zh-Hans.lproj/InfoPlist.strings` 与 `en.lproj/InfoPlist.strings`——SideStore / AltStore 个人免费签可顺利完成 App ID 注册并保留 `App Group` 权限，简体中文桌面图标仍优雅显示为 **「开幕 Camlo」**。\n- 完整继承 `v1.3.2` 对 iPhone Duo 折叠屏 `retinaMultiplier` 与内屏偏移的修复、10 套原创「次元 3D」二次元交互云端包与金库旧包自动原地自愈。\n\n### Fix SideStore / AltStore Free Apple ID Installation Failure (#6)\n- **Fixed `appIdName` Validation Error**: Thanks to `@linszx` for the detailed root-cause report! SideStore / AltStore pass the top-level `Info.plist` `CFBundleDisplayName` directly to Apple's `addAppId` Developer Portal API, which rejects non-ASCII characters (`\"开幕 Camlo\"`).\n\n…（完整更新日志请前往 GitHub Release 查看）",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.3/Camlo_v1.3.3_Bilingual.ipa",
+          "size": 9541240,
+          "buildVersion": "26",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-11-17T23:46:39Z",
+          "localizedDescription": "## Camlo v1.3.2 (Build 25)\n\n### 修复 iPhone Duo（折叠屏）所有壁纸缩小为 1/3 与展开内屏偏移问题 (#4)\n- **彻底修复缩放比例 (`retinaMultiplier: 3 → 1`)**：在 `WallpaperKit` `<wallpapers>` 多屏描述中，由于 Camlo 以逻辑点坐标（外屏 `466×678`、内屏 `951×669`）编译底层 Core Animation 图层树，将其 `retinaMultiplier` 设为 `3` 会导致系统 `WKParameterizedCAPackageLoader` 将绘制尺寸再除以 `3`，从而把壁纸缩小为约 `1/3`（实测 `951×669` px）；现已修正为 `retinaMultiplier = 1` 并保留完整物理像素资源。\n- **修复展开内屏居中偏移 (`BACKGROUND_INNER` / `FLOATING_INNER` position 对齐)**：在折叠屏展开状态下，`WKParameterizedCAWallpaperRepresentedView` 会将 `BACKGROUND_INNER` / `FLOATING_INNER` 直接挂入外屏 `__capRootLayer__` 的 `hostingLayer`（中心点 `233 339`），旧版 `475.5 334.5` 坐标会导致向右下角明显偏移；现统一对齐为 `233 339`，实现外屏/内屏严丝合缝全屏铺满。\n- **Duo 导出分辨率升级**：外屏素材采样升级至原生 `@3x`（`1398×2034`），展开内屏升级至高清（`2282×1606`）；10 套官方云端 iPhone Duo 双屏壁纸（`18951`–`18960`）已全量重新编译并通过 `CAPackage` 渲染校验。\n- **金库旧包自动原地自愈 + 120Hz 实时预览居中修复**：升级至 `v1.3.2` 后，已下载或自制保存在金库的旧版 Duo `.tendies` 包会在后台与写入瞬间自动原地修复（无需重新下载或重新创作，只需重新点击一次**「一键应用到锁屏」**并注销即可满屏生效）；同时修复应用内 `120Hz` 实时预览外/内屏定位。\n\n### Fix iPhone Duo 1/3 Shrunk Scaling & Off-Center Inner Screen (#4)\n- **Fixed `retinaMultiplier` (`3 → 1`)**: `CAMLCompiler` authors Duo root layers in logical points (`466×678` Outer, `951×669` Inner); changing `<wallpapers>` `retinaMultiplier` from `3` to `1` stops `WallpaperKit` from shrinking the rendered wallpaper to `1/3` size while keeping full-resolution texture assets (`1398×2034` Outer `@3x`, `2282×1606` Inner).\n\n…（完整更新日志请前往 GitHub Release 查看）",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.2/Camlo_v1.3.2_Bilingual.ipa",
+          "size": 9540236,
+          "buildVersion": "25",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-11-17T15:05:46Z",
+          "localizedDescription": "## What's New in Camlo v1.3.1 (Build 24)\n\n### 1. 10 Original 「次元 3D (Anime 3D)」 Cloud Wallpapers (`ParameterizedCA` + Apple Vision Clock Depth)\n- Official zero-bloat Cloud Gallery (`wallpapers/`) expanded from 60 to **70 packs** (**395+ total** across Official + Community channels), while keeping `Camlo_v1.3.1_Bilingual.ipa` ultra-slim at **~9.5 MB (`9.1 MiB`)**.\n- All 10 new 100%-original Anime packs (`18961`–`18970`) are natively compiled as single-screen **`ParameterizedCA` (`Marble` / `wantsDeviceMotion = true`)** bundles with **real hardware 120Hz 3D Gyroscope Parallax**, **Apple Vision foreground cutouts occluding the `09:41` clock**, **3-state (`Sleep → Locked → Unlock`) morphing**, and **hardware `CAEmitterLayer` / volumetric particles**:\n  1. `18961` · **墨线初醒 · 樱绘少女** (*Ink Sketch Bloom · Sakura*) — Obsidian ink sketch blooming into full color & drifting sakura\n  2. `18962` · **赛博视界 · 瞳孔开机** (*Cyber Visor · Wake Protocol*) — Standby cyber courier awakening cyan/magenta visor rings\n  3. `18963` · **雨岸平交道 · 破云霞光** (*Rainy Crossing · Sunbreak*) — Coastal rain clearing into amber cumulonimbus sunbeams\n  4. `18964` · **狐面鸟居 · 千灯夜祭** (*Kitsune Torii · Lantern Festival*) — Midnight shrine igniting vermilion-gold lanterns & maple sparks\n  5. `18965` · **猩红爵士 · 破屏切入** (*Crimson Velvet · Cut-In*) — Monochrome phantom erupting into crimson & gold-leaf graphic cut-in\n\n…（完整更新日志请前往 GitHub Release 查看）",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.1/Camlo_v1.3.1_Bilingual.ipa",
+          "size": 9534904,
+          "buildVersion": "24",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami1314",
+      "subtitle": "MobileGestalt 编辑器：系统隐藏功能开关、地区代码",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
+      "iconURL": "https://z4jst.github.io/xigua-ipa-source/icons/com.huami.gestultx.png",
+      "tintColor": "#5856D6",
+      "version": "1.2.4.12230121",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "versionDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403,
+      "versions": [
+        {
+          "version": "1.2.4.12230121",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "buildVersion": "12230121",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.2.3",
+          "date": "2026-12-22T16:22:43Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.3/CHANGELOG_ZH-CN.md)\n\nBuild `12230022`.\n\n### Fixed\n\n- Fixed several LiveContainer issues.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.3/GestaltX_1.2.3.ipa",
+          "size": 7141221,
+          "buildVersion": "12230022",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.2.4.12230121",
+          "date": "2026-12-22T15:48:17Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "buildVersion": "12230121",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.1.1",
+          "date": "2026-11-13T16:46:05Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794,
+          "buildVersion": "11140102",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-11-12T17:14:29Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.0.7/CHANGELOG_ZH-CN.md)\n\nBuild `11130112`.\n\n### Fixed\n\n- Fix container discovery on iOS 27.3 so wallpaper and App Launch Images can locate their containers again.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.0.7/GestaltX_1.0.7.ipa",
+          "size": 3563948,
+          "buildVersion": "11130112",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "DLiPA",
+      "bundleIdentifier": "com.ahmedbafkir.dlipa",
+      "developerName": "AhmedBafkir",
+      "subtitle": "用自己的 Apple ID 下载 App Store IPA（含旧版本）",
+      "localizedDescription": "An iOS app inspired by the ipatool project. It allows users to download, install, and share App Store applications using their Apple ID, with support for downloading older versions — no jailbreak required.",
+      "iconURL": "https://z4jst.github.io/xigua-ipa-source/icons/com.ahmedbafkir.dlipa.png",
+      "tintColor": "#34C759",
+      "version": "1.4",
+      "versionDate": "2026-08-03T08:46:29Z",
+      "versionDescription": "## What's Changed \n\n- Fixed authentication issues\n- Multi-language support (AI translations):\n  - Chinese, Simplified\n  - French\n  - German\n  - Hindi\n  - Indonesian\n  - Italian\n  - Japanese\n  - Korean\n  - Russian\n  - Spanish\n  - Turkish\n  - Vietnamese\n\n## Support the app ♡\nIf you find this project useful, I would be very grateful for your support in its continuation and development.\n\n[![Support DLiPA](https://img.shields.io/badge/PayPal-Support_DLiPA-blue?logo=paypal)](https://www.paypal.com/ncp/payment/RLKKWBYSKSPVU)",
+      "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
+      "size": 534245,
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-08-03T08:46:29Z",
+          "localizedDescription": "## What's Changed \n\n- Fixed authentication issues\n- Multi-language support (AI translations):\n  - Chinese, Simplified\n  - French\n  - German\n  - Hindi\n  - Indonesian\n  - Italian\n  - Japanese\n  - Korean\n  - Russian\n  - Spanish\n  - Turkish\n  - Vietnamese\n\n## Support the app ♡\nIf you find this project useful, I would be very grateful for your support in its continuation and development.\n\n[![Support DLiPA](https://img.shields.io/badge/PayPal-Support_DLiPA-blue?logo=paypal)](https://www.paypal.com/ncp/payment/RLKKWBYSKSPVU)",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa",
+          "size": 534245,
+          "buildVersion": "1",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.3",
+          "date": "2026-06-17T01:22:52Z",
+          "localizedDescription": "## What's Changed\n\n### New Feature\n- Ability to download a specific version of any app using the Version ID.\n- Access your last 15 searches instantly just by tapping the search bar for quick navigation.\n\n### Fixes\n- Resolved the login issue.\n- Resolved the \"An unknown error occurred\" issue when downloading certain popular apps, including Google and Microsoft apps and others.\n- Fixed an issue that caused the app to crash when searching after setting a search limit.\n- Fixed a bug where downloaded data was not automatically deleted when selecting \"Delete account with files\".\n\n### Improvements\n- Other minor fixes.",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.3/DLiPA_v1.3.ipa",
+          "size": 479107,
+          "buildVersion": "1",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.2",
+          "date": "2026-02-22T21:04:04Z",
+          "localizedDescription": "### What's Changed\n\n- Fixed login issue.\n- Fixed other general issues.",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.2/DLiPA_v1.2.ipa",
+          "size": 471971,
+          "buildVersion": "1",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.1",
+          "date": "2025-11-16T17:59:20Z",
+          "localizedDescription": "### What's Changed\n\n- Fixed an issue where the app would crash when downloading very large apps (1 GB or more).\n- Resolved interface freezing during processing operations.\n- Added a progress bar showing the processing time.\n- The minimum OS version for each downloaded app is displayed.\n- Fixed other general issues.\n- Added support for iOS 26.",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.1/DLiPA_v1.1.ipa",
+          "size": 480115,
+          "buildVersion": "1",
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2025-06-07T17:24:30Z",
+          "localizedDescription": "Initial Release.",
+          "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/1.0.0/DLiPA_v1.0.0.ipa",
+          "size": 480247,
+          "buildVersion": "1",
+          "minOSVersion": "13.0"
+        }
+      ]
     }
   ],
   "news": [],
