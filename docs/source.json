@@ -344,6 +344,67 @@
           "minOSVersion": "13.0"
         }
       ]
+    },
+    {
+      "name": "Asspp",
+      "bundleIdentifier": "wiki.qaq.Asspp",
+      "developerName": "Lakr233",
+      "subtitle": "多区 App Store 管理器：切区、攒 IPA 库",
+      "localizedDescription": "The App Store for your multi-account eco system.",
+      "iconURL": "https://z4jst.github.io/xigua-ipa-source/icons/wiki.qaq.Asspp.png",
+      "tintColor": "#007AFF",
+      "version": "4.2.0.0",
+      "versionDate": "2026-10-20T03:08:48Z",
+      "versionDescription": "## Changes\n\n- Recover downloads when Apple returns an empty HTTP 500 by retrying the version-pinned request through the bag’s update endpoint.\n- Update ApplePackage to 2.0.3 with Swift 6.2 compatibility fixes.\n- Report Keychain save failures before completing login, and preserve stored data when loading fails.\n- Improve empty account layout, editable device identifiers, and account table column widths.\n- Remove personal metadata from bundled installation certificates and omit the CA private key.\n- Explicitly clear development teams for release builds and check packaged artifacts before publication.\n\n## Installation certificate\n\nThe local installation CA was replaced to remove personal metadata. If you use OTA installation, install and trust the new certificate from Settings after updating.\n\nThe release contains an unsigned iOS IPA and a macOS ZIP without a personal development team.",
+      "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
+      "size": 16458246,
+      "versions": [
+        {
+          "version": "4.2.0.0",
+          "date": "2026-10-20T03:08:48Z",
+          "localizedDescription": "## Changes\n\n- Recover downloads when Apple returns an empty HTTP 500 by retrying the version-pinned request through the bag’s update endpoint.\n- Update ApplePackage to 2.0.3 with Swift 6.2 compatibility fixes.\n- Report Keychain save failures before completing login, and preserve stored data when loading fails.\n- Improve empty account layout, editable device identifiers, and account table column widths.\n- Remove personal metadata from bundled installation certificates and omit the CA private key.\n- Explicitly clear development teams for release builds and check packaged artifacts before publication.\n\n## Installation certificate\n\nThe local installation CA was replaced to remove personal metadata. If you use OTA installation, install and trust the new certificate from Settings after updating.\n\nThe release contains an unsigned iOS IPA and a macOS ZIP without a personal development team.",
+          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
+          "size": 16458246,
+          "buildVersion": "0",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.2.0.0",
+          "date": "2026-06-14T02:47:42Z",
+          "localizedDescription": "Release 4.2.1",
+          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.1/Asspp.ipa",
+          "size": 15162563,
+          "buildVersion": "0",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.2.0.0",
+          "date": "2026-06-12T08:23:55Z",
+          "localizedDescription": "Release 4.2.0",
+          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.0/Asspp.ipa",
+          "size": 15153128,
+          "buildVersion": "0",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.1.1",
+          "date": "2026-02-20T17:26:46Z",
+          "localizedDescription": "### New Features\n- **macOS Installed Apps tab** — view and update apps on connected devices\n- **In-app logging** — built-in log viewer for debugging\n- **Chinese localization** (zh-Hans)\n- **iTunesMetadata injection** — IPAs now include proper App Store metadata\n\n### Improvements\n- Migrated to `@Observable` and modern SwiftUI patterns\n- Modernized UI with AsyncButton, grouped Form style, and enriched package details\n- Fixed buttons not tappable in iOS Settings\n\n### Bug Fixes\n- **Fixed login failure due to empty response body** — login now works correctly\n- Fixed install failure message not showing\n- Fixed macOS login sheet",
+          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.1.1/Asspp.ipa",
+          "size": 13586686,
+          "buildVersion": "0",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.0",
+          "date": "2025-10-16T21:15:10Z",
+          "localizedDescription": "## What's Changed\n* Fix macOS login sheet by @LiYanan2004 in https://github.com/Lakr233/Asspp/pull/48\n* Update macOS password field style\n* Update macOS installer with more detailed error information\n* Update App icons with more accurate corner radius\n\n## New Contributors\n* @LiYanan2004 made their first contribution in https://github.com/Lakr233/Asspp/pull/48\n\n**Full Changelog**: https://github.com/Lakr233/Asspp/compare/3.0.24...3.0.25",
+          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/3.0.25/Asspp.ipa",
+          "size": 10917639,
+          "buildVersion": "25",
+          "minOSVersion": "15.0"
+        }
+      ]
     }
   ],
   "news": [],

@@ -295,5 +295,60 @@
     "build_version": "1",
     "min_os_version": "13.0",
     "icon_file": "icons/com.ahmedbafkir.dlipa.png"
+  },
+  "658153516": {
+    "repo": "Lakr233/Asspp",
+    "asset_name": "Asspp.ipa",
+    "updated_at": "2026-10-20T03:30:09Z",
+    "bundle_id": "wiki.qaq.Asspp",
+    "app_name": "Asspp",
+    "short_version": "4.2.0",
+    "build_version": "0",
+    "min_os_version": "17.0",
+    "icon_file": "icons/wiki.qaq.Asspp.png"
+  },
+  "446987832": {
+    "repo": "Lakr233/Asspp",
+    "asset_name": "Asspp.ipa",
+    "updated_at": "2026-06-14T02:47:45Z",
+    "bundle_id": "wiki.qaq.Asspp",
+    "app_name": "Asspp",
+    "short_version": "4.2.0",
+    "build_version": "0",
+    "min_os_version": "17.0",
+    "icon_file": "icons/wiki.qaq.Asspp.png"
+  },
+  "445330558": {
+    "repo": "Lakr233/Asspp",
+    "asset_name": "Asspp.ipa",
+    "updated_at": "2026-06-12T04:16:50Z",
+    "bundle_id": "wiki.qaq.Asspp",
+    "app_name": "Asspp",
+    "short_version": "4.2.0",
+    "build_version": "0",
+    "min_os_version": "17.0",
+    "icon_file": "icons/wiki.qaq.Asspp.png"
+  },
+  "359288279": {
+    "repo": "Lakr233/Asspp",
+    "asset_name": "Asspp.ipa",
+    "updated_at": "2026-02-20T17:26:31Z",
+    "bundle_id": "wiki.qaq.Asspp",
+    "app_name": "Asspp",
+    "short_version": "4.1.1",
+    "build_version": "0",
+    "min_os_version": "17.0",
+    "icon_file": "icons/wiki.qaq.Asspp.png"
+  },
+  "305194253": {
+    "repo": "Lakr233/Asspp",
+    "asset_name": "Asspp.ipa",
+    "updated_at": "2025-10-16T21:14:08Z",
+    "bundle_id": "wiki.qaq.Asspp",
+    "app_name": "Asspp",
+    "short_version": "3.0",
+    "build_version": "25",
+    "min_os_version": "15.0",
+    "icon_file": "icons/wiki.qaq.Asspp.png"
   }
 }
