@@ -49,6 +49,45 @@
       "subtitle": "Bilibili 第三方客户端：SponsorBlock、多账号、无痕",
       "tint_color": "#FB7299",
       "icon_url": ""
+    },
+    {
+      "repo": "Kianuni/Camlo",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^Camlo_.*\\.ipa$",
+      "version_strategy": "auto",
+      "name": "Camlo",
+      "developer_name": "Kianuni",
+      "subtitle": "开幕：滑动解锁变身、裸眼 3D 与动态锁屏壁纸",
+      "tint_color": "#FF9500",
+      "icon_url": ""
+    },
+    {
+      "repo": "huami1314/GestaltX",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^GestaltX_.*\\.ipa$",
+      "version_strategy": "auto",
+      "name": "GestaltX",
+      "developer_name": "huami1314",
+      "subtitle": "MobileGestalt 编辑器：系统隐藏功能开关、地区代码",
+      "tint_color": "#5856D6",
+      "icon_url": ""
+    },
+    {
+      "repo": "AhmedBafkir/DLiPA",
+      "enabled": true,
+      "include_prerelease": false,
+      "tag_regex": "",
+      "asset_regex": "(?i)^DLiPA_.*\\.ipa$",
+      "version_strategy": "auto",
+      "name": "DLiPA",
+      "developer_name": "AhmedBafkir",
+      "subtitle": "用自己的 Apple ID 下载 App Store IPA（含旧版本）",
+      "tint_color": "#34C759",
+      "icon_url": ""
     }
   ]
 }
