@@ -579,12 +579,21 @@
       "localizedDescription": "An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts, what actually reaches the cell, all 30 temperature sensors, and the USB-PD handshake.",
       "iconURL": "https://z4jst.github.io/xigua-ipa-source/icons/org.zhaohe.MiniWatts.png",
       "tintColor": "#FFCC00",
-      "version": "1.8.0",
-      "versionDate": "2026-12-25T03:29:55Z",
-      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **电池档案。** 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（`Analytics-…`），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。\n- **识别 AVS 可调电压。** 适配器页能认出 SPR AVS 档位，显示为范围（如 9–20 V × 3.00 A）并标明是推断；正在使用时，还会显示当前实际协商的电压和电流。iOS 没有给出电压的档位（多半是 PPS）现在也会列出来，不再隐藏。感谢 @JieHou3 提供 iPhone 18 Pro 的数据和实现。(#35, #36, #38)\n- **适配 iPhone Duo。** 内屏分成两栏，热力图画的是折叠屏的轮廓，灵动岛里的数值不再被截断。感谢 @rogercheng3 实现并在真机上测试。(#39)\n\n## 改进\n\n- 适配器页新增\"协议\"一行；\"协商档位\"改为显示实际协商的电压和电流，而不是菜单上限。\n- 设置 → 电池能量 可以采用根据最新日志满充容量估算的数值，不会自动修改。\n\n## 注意\n\n- 电池档案目前只用一台 iPhone Air（iOS 27）的真实日志验证过。其他机型如果导入失败，或者数值、日期看起来不对，请反馈。\n- 档案按日志覆盖的那一天记录，通常比文件名里的日期早一天。系统分享菜单每次只会传来一份日志，多份请用页面里的“导入日志”。\n- AVS 的界面在合并时做过调整，调整后只在模拟器里看过。如果你有支持 AVS 的手机和充电器，欢迎确认显示是否正确。\n- iPhone Duo 有两块电池。有用户实测，传感器只覆盖其中一块，所以显示的充电功率会明显低于实际值，这一版还没有处理。\n\n---\n\n## New\n\n…（完整更新日志请前往 GitHub Release 查看）",
-      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
-      "size": 3533319,
+      "version": "1.9.0",
+      "versionDate": "2026-12-30T02:11:25Z",
+      "versionDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **精确电池读数（可选，默认关闭）。** 在 设置 → 精确电池读数 导入 [idevice_pair](https://github.com/jkcoxson/idevice_pair) 为本机导出的配对文件后，MiniWatts 可以读到 iOS 平时不给 App 的电量计数据：剩余电量（mAh）、健康度和循环次数。放电功率改用电量计的电流计算，不再靠电量百分比估算；充电预计时间按 mAh 的变化计算；无线充电时也能显示输入功率。感谢 @zhiqiang02 实现。(#42)\n  - **Lockdown 文件**：通过本机 Wi-Fi 直连，不需要 VPN。需要打开无线调试，并连接有 IPv4 的 Wi-Fi，只有蜂窝网络时不能用。\n  - **Remote Pairing 文件**：需要回环 VPN 或局域网网关，端口会自动查找。\n- **充电时在后台保持运行（可选，默认关闭）。** 在 设置 → 记录 打开后，MiniWatts 会播放静音，让读数和充电记录在后台或锁屏时继续。连接充电器后需要打开一次 MiniWatts 才会开始，拔下充电器后自动停止。\n\n## 改进\n\n- 在 Raw data 里复制的内容会隐藏电池和充电器的序列号，方便贴到公开的反馈里。\n\n## 注意\n\n- 配对文件相当于这台手机的钥匙，请不要分享给别人。它只保存在本机，不参与备份；读到的数据也不会上传。\n- Lockdown 直连只在 iPhone Air（iOS 27.3.1）上验证过，其他系统版本可能会拒绝连接。连接失败时，常规读数不受影响。\n- 在后台时，实时活动仍可能显示为已暂停：iOS 会拒绝只在播放音频的 App 更新它。需要在后台看到会动的数字，请用“悬浮读数”。\n- 如果锁屏一段时间后读数中断，请带上机型和系统版本反馈。\n\n---\n\n## New\n\n- **Precise battery readings (optional, off by default).** Import this device's pairing file from [idevice_pair](https://github.com/jkcoxson/idevice_pair) in Settings → Precise battery readings, and MiniWatts can read the battery gauge that iOS normally keeps from apps: charge left in mAh, health and cycle count. Power on battery is worked out from the gauge's current instead of estimated from the level, the charge forecast follows the mAh, and wireless charging shows its input power. Thanks to @zhiqiang02 for the implementation. (#42)\n\n…（完整更新日志请前往 GitHub Release 查看）",
+      "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+      "size": 5053770,
       "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-12-30T02:11:25Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **精确电池读数（可选，默认关闭）。** 在 设置 → 精确电池读数 导入 [idevice_pair](https://github.com/jkcoxson/idevice_pair) 为本机导出的配对文件后，MiniWatts 可以读到 iOS 平时不给 App 的电量计数据：剩余电量（mAh）、健康度和循环次数。放电功率改用电量计的电流计算，不再靠电量百分比估算；充电预计时间按 mAh 的变化计算；无线充电时也能显示输入功率。感谢 @zhiqiang02 实现。(#42)\n  - **Lockdown 文件**：通过本机 Wi-Fi 直连，不需要 VPN。需要打开无线调试，并连接有 IPv4 的 Wi-Fi，只有蜂窝网络时不能用。\n  - **Remote Pairing 文件**：需要回环 VPN 或局域网网关，端口会自动查找。\n- **充电时在后台保持运行（可选，默认关闭）。** 在 设置 → 记录 打开后，MiniWatts 会播放静音，让读数和充电记录在后台或锁屏时继续。连接充电器后需要打开一次 MiniWatts 才会开始，拔下充电器后自动停止。\n\n## 改进\n\n- 在 Raw data 里复制的内容会隐藏电池和充电器的序列号，方便贴到公开的反馈里。\n\n## 注意\n\n- 配对文件相当于这台手机的钥匙，请不要分享给别人。它只保存在本机，不参与备份；读到的数据也不会上传。\n- Lockdown 直连只在 iPhone Air（iOS 27.3.1）上验证过，其他系统版本可能会拒绝连接。连接失败时，常规读数不受影响。\n- 在后台时，实时活动仍可能显示为已暂停：iOS 会拒绝只在播放音频的 App 更新它。需要在后台看到会动的数字，请用“悬浮读数”。\n- 如果锁屏一段时间后读数中断，请带上机型和系统版本反馈。\n\n---\n\n## New\n\n- **Precise battery readings (optional, off by default).** Import this device's pairing file from [idevice_pair](https://github.com/jkcoxson/idevice_pair) in Settings → Precise battery readings, and MiniWatts can read the battery gauge that iOS normally keeps from apps: charge left in mAh, health and cycle count. Power on battery is worked out from the gauge's current instead of estimated from the level, the charge forecast follows the mAh, and wireless charging shows its input power. Thanks to @zhiqiang02 for the implementation. (#42)\n\n…（完整更新日志请前往 GitHub Release 查看）",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+          "size": 5053770,
+          "buildVersion": "32",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.8.0",
           "date": "2026-12-25T03:29:55Z",
@@ -619,15 +628,6 @@
           "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.6.0/MiniWatts-unsigned.ipa",
           "size": 3332420,
           "buildVersion": "21",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.5.1",
-          "date": "2026-10-13T02:45:39Z",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 改进\n\n- **输入读数不完整时，不再当作输入功率显示。** 在 iPad Pro 和 iPhone 18 Pro Max 上，输入传感器只测到了一部分功率（比如实际 43.5 W 只显示 21.8 W）。现在当进入电芯的功率比输入读数还大时，表盘改为显示\"进入电池\"的功率，不再计算效率和适配器利用率，并在功率页和适配器页说明原因。\n- **电池温度改用中位数。** 部分机型有四个同名的电池温度传感器，其中一个明显偏高。\"电池\"读数、热力图上的电池标记和分区标题现在都用中位数，四个读数仍然逐个列出。\n- **异常温度不再参与计算。** 以下读数不再计入热力图和最高温度，但仍保留在\"原始数据\"里，并注明原因：低于 −10 °C 的 PMU 传感器、高于 85 °C 而结温对不上的充电芯片温度、恰好为 0.0 °C 的传感器。\n- **支持 iPad。** 支持横竖屏，内容不再横向拉满。iPad 的传感器对应关系还没有验证，数据仅供参考。\n- **文案更准确。** \"来自充电器\"改为\"手机接口处 / 充电线圈处\"；适配器页注明额定功率是协商出的上限，不是功率计读数。\n- **原始数据更便于反馈。** 每个传感器带上服务编号，并列出被排除的读数。\n\n## 修复\n\n- 适配器：供电规格列表里不再出现\"65.5 V × 65.53 A\"这样的无效档位。\n- 实时活动：App 在前台时，读数变化 0.05 就会更新，不再等到变化 0.2 W 或 0.5 °C。\n\n## 注意\n\n- 这些修复是根据用户反馈的数据做的，没有在对应机型的真机上验证过。如果你的机型上读数仍然不对，请在 设置 → 原始数据 里复制导出并反馈。\n- iPhone 18 Pro Max 高功率充电时的完整输入功率仍然读不到，需要该机型在 45 W 状态下的原始数据导出。\n- App 退到后台后，灵动岛上的读数会停住，这是系统限制；想持续看实时读数请使用悬浮表。\n\n---\n\n## Improvements\n\n- **An incomplete input reading is no longer shown as the input.** On an iPad Pro and an iPhone 18 Pro Max the input sensors see only part of the power (21.8 W shown for a real 43.5 W, for one). When more power is reaching the cell than the input reading accounts for, the dial now shows the \"into battery\" figure, efficiency and adapter utilisation are not worked out, and the Power and Adapter pages say why.\n\n…（完整更新日志请前往 GitHub Release 查看）",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.5.1/MiniWatts-unsigned.ipa",
-          "size": 3305290,
-          "buildVersion": "20",
           "minOSVersion": "17.0"
         }
       ]

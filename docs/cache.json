@@ -603,5 +603,16 @@
     "build_version": "37",
     "min_os_version": "16.0",
     "icon_file": "icons/app.local.iPadn.png"
+  },
+  "968819335": {
+    "repo": "ResistanceTo/MiniWatts",
+    "asset_name": "MiniWatts-unsigned.ipa",
+    "updated_at": "2026-12-30T02:11:25Z",
+    "bundle_id": "org.zhaohe.MiniWatts",
+    "app_name": "MiniWatts",
+    "short_version": "1.9.0",
+    "build_version": "32",
+    "min_os_version": "17.0",
+    "icon_file": "icons/org.zhaohe.MiniWatts.png"
   }
 }
