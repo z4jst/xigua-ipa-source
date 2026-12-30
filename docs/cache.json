@@ -614,5 +614,16 @@
     "build_version": "32",
     "min_os_version": "17.0",
     "icon_file": "icons/org.zhaohe.MiniWatts.png"
+  },
+  "969808529": {
+    "repo": "bggRGjQaUbCoE/PiliPlus",
+    "asset_name": "PiliPlus_ios_2.2.2+5765.ipa",
+    "updated_at": "2026-12-30T06:13:01Z",
+    "bundle_id": "com.example.piliplus",
+    "app_name": "PiliPlus",
+    "short_version": "2.2.2",
+    "build_version": "5765",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.example.piliplus.png"
   }
 }
