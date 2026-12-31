@@ -637,7 +637,7 @@
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
       "subtitle": "App Store 历史版本下载与已购应用管理",
-      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
+      "localizedDescription": "iOS App Store IPA downloader & installer. Public repo archived at v2.3.5; v3.0+ official builds & updates via Afdian (afdian.com/a/mengangs) & @ipadn_bot (works with or without Telegram); announcements: t.me/ipadn_official",
       "iconURL": "https://z4jst.github.io/xigua-ipa-source/icons/app.local.iPadn.png",
       "tintColor": "#5AC8FA",
       "version": "2.3.5",
