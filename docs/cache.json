@@ -625,5 +625,16 @@
     "build_version": "5765",
     "min_os_version": "15.0",
     "icon_file": "icons/com.example.piliplus.png"
+  },
+  "974514365": {
+    "repo": "infinityf4p/TiebaPure-iOS",
+    "asset_name": "TiebaPure-v1.5.1-unsigned.ipa",
+    "updated_at": "2026-12-30T22:47:46Z",
+    "bundle_id": "dev.infinityf4p.tiebapure",
+    "app_name": "TiebaPure",
+    "short_version": "1.5.1",
+    "build_version": "65",
+    "min_os_version": "16.4",
+    "icon_file": "icons/dev.infinityf4p.tiebapure.png"
   }
 }
