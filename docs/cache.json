@@ -647,5 +647,16 @@
     "build_version": "66",
     "min_os_version": "16.4",
     "icon_file": "icons/dev.infinityf4p.tiebapure.png"
+  },
+  "988785572": {
+    "repo": "bggRGjQaUbCoE/PiliPlus",
+    "asset_name": "PiliPlus_ios_2.2.2+5791.ipa",
+    "updated_at": "2027-01-02T09:31:51Z",
+    "bundle_id": "com.example.piliplus",
+    "app_name": "PiliPlus",
+    "short_version": "2.2.2",
+    "build_version": "5791",
+    "min_os_version": "15.0",
+    "icon_file": "icons/com.example.piliplus.png"
   }
 }
