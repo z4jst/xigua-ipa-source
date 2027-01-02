@@ -658,5 +658,38 @@
     "build_version": "5791",
     "min_os_version": "15.0",
     "icon_file": "icons/com.example.piliplus.png"
+  },
+  "990574881": {
+    "repo": "huamurui/zhihu-minus-minus",
+    "asset_name": "zhihu-minus-minus-v0.11.2-unsigned.ipa",
+    "updated_at": "2027-01-02T16:04:17Z",
+    "bundle_id": "com.huamurui.ZhihuMinusMinus",
+    "app_name": "知乎--",
+    "short_version": "0.11.2",
+    "build_version": "1",
+    "min_os_version": "16.4",
+    "icon_file": "icons/com.huamurui.ZhihuMinusMinus.png"
+  },
+  "989023959": {
+    "repo": "huamurui/zhihu-minus-minus",
+    "asset_name": "zhihu-minus-minus-v0.11.0-unsigned.ipa",
+    "updated_at": "2027-01-02T10:28:06Z",
+    "bundle_id": "com.huamurui.ZhihuMinusMinus",
+    "app_name": "知乎--",
+    "short_version": "0.11.0",
+    "build_version": "1",
+    "min_os_version": "16.4",
+    "icon_file": "icons/com.huamurui.ZhihuMinusMinus.png"
+  },
+  "990026824": {
+    "repo": "huamurui/zhihu-minus-minus",
+    "asset_name": "zhihu-minus-minus-v0.11.1-unsigned.ipa",
+    "updated_at": "2027-01-02T14:10:44Z",
+    "bundle_id": "com.huamurui.ZhihuMinusMinus",
+    "app_name": "知乎--",
+    "short_version": "0.11.1",
+    "build_version": "1",
+    "min_os_version": "16.4",
+    "icon_file": "icons/com.huamurui.ZhihuMinusMinus.png"
   }
 }
